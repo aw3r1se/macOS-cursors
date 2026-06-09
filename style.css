@@ -43,7 +43,7 @@ html {
 }
 
 .cursor-not-allowed {
-    cursor: url('./cursors/not_allowed.cur'), text;
+    cursor: url('./cursors/not_allowed.cur'), not-allowed;
 }
 
 .cursor-zoom-in {
